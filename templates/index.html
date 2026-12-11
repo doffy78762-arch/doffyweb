@@ -2,6 +2,7 @@
 Author: W3layouts
 Author URL: http://w3layouts.com
 -->
+{% load static %}
 <!doctype html>
 <html lang="en">
 
@@ -14,7 +15,7 @@ Author URL: http://w3layouts.com
     <link href="//fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
     <!--//google-fonts -->
     <!-- Template CSS -->
-    <link rel="stylesheet" href="assets/css/style-starter.css">
+    <link rel="stylesheet" href="{% static 'css/style-starter.css' %}">
 </head>
 <!--/Header-->
 
@@ -453,9 +454,9 @@ Author URL: http://w3layouts.com
     </script>
     <!-- //move-top-->
     <!-- Template JavaScript -->
-    <script src="assets/js/jquery-3.3.1.min.js"></script>
-    <script src="assets/js/theme-change.js"></script>
-    
+    <script src="{% static 'js/jquery-3.3.1.min.js' %}"></script>
+    <script src="{% static 'js/theme-change.js' %}"></script>
+
     <!-- MENU-JS -->
     <script>
         $(window).on("scroll", function() {
@@ -498,7 +499,7 @@ Author URL: http://w3layouts.com
     <!-- //disable body scroll which navbar is in active -->
 
     <!-- //bootstrap -->
-    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
 
 </body>
 
